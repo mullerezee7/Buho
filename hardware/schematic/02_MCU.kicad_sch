@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "601f52ef-9697-4b50-9d69-abaf36d8c071")
+	(paper "A4")
+	(lib_symbols)
+	(text "Apollo4, clocks, reset, boot y programación"
+		(exclude_from_sim no)
+		(at 145.288 22.86 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "ecd96454-a391-42dc-ae98-607b0455d617")
+	)
+)

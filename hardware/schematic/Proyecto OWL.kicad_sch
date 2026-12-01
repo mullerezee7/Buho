@@ -1,0 +1,234 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "edf58b01-2cc4-465f-ba9c-3f0ec012eee5")
+	(paper "A4")
+	(lib_symbols)
+	(text "Conexiones globales"
+		(exclude_from_sim no)
+		(at 145.542 35.56 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "6b7046f0-7101-439d-a30c-71dc5213edfa")
+	)
+	(sheet
+		(at 64.77 104.14)
+		(size 30.48 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "1ebccbad-1924-4af3-a791-cedc2dd40c97")
+		(property "Sheetname" "05_MIC"
+			(at 64.77 103.4284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_MIC.kicad_sch"
+			(at 64.77 116.1546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Proyecto OWL"
+				(path "/edf58b01-2cc4-465f-ba9c-3f0ec012eee5"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 76.2)
+		(size 34.29 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2983dc4a-f467-4e29-ab77-134410217814")
+		(property "Sheetname" "01_Power"
+			(at 139.7 75.4884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_Power.kicad_sch"
+			(at 139.7 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Proyecto OWL"
+				(path "/edf58b01-2cc4-465f-ba9c-3f0ec012eee5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 107.95 106.68)
+		(size 34.29 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "52fc7ace-0091-4cb3-ad2a-02ce9c01a88f")
+		(property "Sheetname" "03_AUDIO_CODEC"
+			(at 107.95 105.9684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_Audio.kicad_sch"
+			(at 107.95 116.1546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Proyecto OWL"
+				(path "/edf58b01-2cc4-465f-ba9c-3f0ec012eee5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 151.13 105.41)
+		(size 34.29 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "692cf60a-7f27-4c44-99d2-b64551d1e7d7")
+		(property "Sheetname" "02_MCU"
+			(at 151.13 104.6984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_MCU.kicad_sch"
+			(at 151.13 116.1546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Proyecto OWL"
+				(path "/edf58b01-2cc4-465f-ba9c-3f0ec012eee5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 195.58 105.41)
+		(size 34.29 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "bb187012-db43-41cd-a54b-420d425a6207")
+		(property "Sheetname" "04_Storage"
+			(at 195.58 104.6984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_storage.kicad_sch"
+			(at 195.58 116.1546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Proyecto OWL"
+				(path "/edf58b01-2cc4-465f-ba9c-3f0ec012eee5"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "f5d23a94-dde1-42a8-a1af-b97c47d83866")
+	(paper "A4")
+	(lib_symbols)
+	(text "Micrófono, polarización y acondicionamiento"
+		(exclude_from_sim no)
+		(at 149.098 24.384 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6d185abd-1fbe-45ec-8683-f8460eadd954")
+	)
+)
