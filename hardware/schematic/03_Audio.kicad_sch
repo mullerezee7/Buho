@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "b34851ae-5a97-4e33-8681-0721f9c4061a")
+	(paper "A4")
+	(lib_symbols)
+	(text "TLV320ADC3120, I2S y alimentación analógica"
+		(exclude_from_sim no)
+		(at 140.208 29.464 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "aae2c900-0e8e-42f1-8efc-0a73ad07e30d")
+	)
+)

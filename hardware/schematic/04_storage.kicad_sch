@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "63ac9b3c-a652-4ed4-8622-d8c0060a9188")
+	(paper "A4")
+	(lib_symbols)
+	(text "microSD, MRAM y señales de control"
+		(exclude_from_sim no)
+		(at 159.512 21.336 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "43f316c0-74ae-42dc-aa26-240155201e5c")
+	)
+)
