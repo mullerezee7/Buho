@@ -423,7 +423,7 @@
     ],
     [
       "2983dc4a-f467-4e29-ab77-134410217814",
-      "01_Power"
+      "01_POWER"
     ],
     [
       "692cf60a-7f27-4c44-99d2-b64551d1e7d7",
@@ -435,11 +435,19 @@
     ],
     [
       "bb187012-db43-41cd-a54b-420d425a6207",
-      "04_Storage"
+      "04_STORAGE"
     ],
     [
       "1ebccbad-1924-4af3-a791-cedc2dd40c97",
       "05_MIC"
+    ],
+    [
+      "45555228-97e2-4e31-b9c0-206be30c11b2",
+      "06_SENSORS"
+    ],
+    [
+      "9f1f36f3-1970-497c-aba8-db580ffce3e1",
+      "07_CONNECTIVITY"
     ]
   ],
   "text_variables": {}

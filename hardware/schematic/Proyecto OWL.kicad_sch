@@ -58,8 +58,8 @@
 		)
 	)
 	(sheet
-		(at 139.7 76.2)
-		(size 34.29 10.16)
+		(at 127 54.61)
+		(size 33.02 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -73,8 +73,8 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "2983dc4a-f467-4e29-ab77-134410217814")
-		(property "Sheetname" "01_Power"
-			(at 139.7 75.4884 0)
+		(property "Sheetname" "01_POWER"
+			(at 127 53.8984 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -83,7 +83,7 @@
 			)
 		)
 		(property "Sheetfile" "01_Power.kicad_sch"
-			(at 139.7 86.9446 0)
+			(at 127 69.1646 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -95,6 +95,48 @@
 			(project "Proyecto OWL"
 				(path "/edf58b01-2cc4-465f-ba9c-3f0ec012eee5"
 					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 91.44 137.16)
+		(size 33.02 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "45555228-97e2-4e31-b9c0-206be30c11b2")
+		(property "Sheetname" "06_SENSORS"
+			(at 91.44 136.4484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "06_Sensors.kicad_sch"
+			(at 91.44 152.9846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Proyecto OWL"
+				(path "/edf58b01-2cc4-465f-ba9c-3f0ec012eee5"
+					(page "7")
 				)
 			)
 		)
@@ -184,6 +226,48 @@
 		)
 	)
 	(sheet
+		(at 147.32 138.43)
+		(size 35.56 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9f1f36f3-1970-497c-aba8-db580ffce3e1")
+		(property "Sheetname" "07_CONNECTIVITY"
+			(at 147.32 137.7184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "07_Connectivity.kicad_sch"
+			(at 147.32 152.9846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Proyecto OWL"
+				(path "/edf58b01-2cc4-465f-ba9c-3f0ec012eee5"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 195.58 105.41)
 		(size 34.29 10.16)
 		(exclude_from_sim no)
@@ -199,7 +283,7 @@
 			(color 0 0 0 0.0000)
 		)
 		(uuid "bb187012-db43-41cd-a54b-420d425a6207")
-		(property "Sheetname" "04_Storage"
+		(property "Sheetname" "04_STORAGE"
 			(at 195.58 104.6984 0)
 			(effects
 				(font
