@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "proyecto_grabadora")(type "KiCad")(uri "${KIPRJMOD}/sym/proyecto_grabadora.kicad_sym")(options "")(descr ""))
+)
